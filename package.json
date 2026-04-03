@@ -1,0 +1,15 @@
+{
+  "name": "teachable-machine-vision-app",
+  "version": "1.0.0",
+  "description": "Premium Web UI for Teachable Machine Vision",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "tensorflow",
+    "teachable-machine"
+  ],
+  "author": "",
+  "license": "MIT"
+}
